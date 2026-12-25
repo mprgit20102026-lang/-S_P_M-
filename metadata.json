@@ -1,0 +1,6 @@
+{
+  "name": "SMART PLAY MAHN",
+  "description": "An original offline-first intelligent discovery puzzle adventure across 12 interconnected zones with adaptive intelligence, bilingual Arabic/English RTL/LTR UI, Room persistence, and DataStore settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,42 @@
-<div align="center">
+# SMART PLAY MAHN — لعبة ذكاء واكتشاف أصلية للأندرويد
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**SMART PLAY MAHN** تطبيق Android أصلي مكتوب بالكامل بلغة **Kotlin** وواجهة **Jetpack Compose (Material 3)** ويعمل **100% دون إنترنت** باستخدام **Room Database** و **DataStore**.
 
-  <h1>Built with AI Studio</h2>
+---
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## دليل سريع للمبتدئين في GitHub (خطوة بخطوة)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 1. رفع المشروع إلى حسابك على GitHub
+1. اضغط على زر **GitHub** الموجود أسفل هذه المحادثة لربط المشروع بمستودع جديد على حسابك في GitHub.
+2. اختر اسماً للمستودع مثل: `SMART-PLAY-MAHN`.
+3. اضغط **Push / Sync** ليتم رفع جميع الملفات تلقائياً دون الحاجة لكتابة أي أوامر Git!
 
-</div>
+### 2. كيف يعمل البناء التلقائي لملف APK؟
+- فور رفع المشروع إلى GitHub، يقرأ GitHub الملف `.github/workflows/build-apk.yml` تلقائياً.
+- يقوم الخادم بتشغيل اختبارات التحقق من جميع الألغاز (`testDebugUnitTest`).
+- ثم يبني ملف APK حقيقي قابل للتثبيت (`assembleDebug`).
+- لا توجد أي كلمات مرور أو مفاتيح سرية داخل المستودع؛ يتم توليد مفتاح Debug مؤقت فقط أثناء البناء في السحابة.
+
+### 3. تنزيل ملف APK وتثبيته على هاتفك الأندرويد
+1. افتح مستودعك على موقع `github.com`.
+2. اضغط على تبويب **Actions** في الأعلى.
+3. افتح آخر عملية بناء عليها علامة صح خضراء (✅).
+4. انزل إلى قسم **Artifacts**.
+5. اضغط على **SMART-PLAY-MAHN-debug-apk** لتنزيل الملف المضغوط (ZIP).
+6. فك الضغط على هاتفك لتجد ملف `.apk`.
+7. اضغط على الملف لتثبيته (قد يطلب الهاتف السماح بـ "تثبيت التطبيقات من مصادر غير معروفة" أول مرة فقط).
+
+### 4. تحديث اللعبة وإصدار نسخة جديدة (Release)
+- عند تعديل أي ميزة في المشروع ورفعها، سيُبنى APK جديد تلقائياً.
+- لإنشاء إصدار رسمي في صفحة **Releases**، أنشئ Tag باسم مثل `v1.1` على GitHub.
+
+---
+
+## البنية التقنية
+- **اسم التطبيق**: SMART PLAY MAHN
+- **معرّف الحزمة (applicationId)**: `com.smartplaymahn.game`
+- **اللغة**: Kotlin + Jetpack Compose + Material 3
+- **اللغات داخل اللعبة**: العربية (RTL) والإنجليزية (LTR) مع تبديل فوري
+- **التخزين المحلي**: Room Database + Preferences DataStore
+- **العالم المترابط**: 12 منطقة قصصية × 3 مراحل أساسية + غرفة تدريب متكيف لا نهائية
+- **الأنظمة**: نظام ذكاء متكيف محلي + محقق رياضي للألغاز (`PuzzleVerifier`) + بطولات محلية + مواجهة ثنائية على نفس الجهاز + محرك صوتي توليدي (`AudioTrack`)
